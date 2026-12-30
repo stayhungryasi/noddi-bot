@@ -10,8 +10,8 @@
   ],
   "bitcoins_new1": []
  },
- "fails": 2,
- "alerted": false,
+ "fails": 3,
+ "alerted": true,
  "started": true,
  "last_ok_date": "2026-12-30"
 }
